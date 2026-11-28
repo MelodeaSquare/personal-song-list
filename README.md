@@ -515,7 +515,7 @@
           id="btnFormatPost"
           class="py-3 px-3 rounded-md border border-[#2B2B2B] bg-[#2B2B2B] text-white font-bold text-xs tracking-wide transition cursor-pointer flex flex-col items-center"
         >
-          <span id="uiFormatPostLabel">Instagram 投稿（バランス最適化）</span>
+          <span id="uiFormatPostLabel">Instagram 投稿</span>
           <span id="uiFormatPostSub" class="text-[10px] font-medium opacity-80 mt-0.5">内容に合わせて自動調整</span>
         </button>
         <button
