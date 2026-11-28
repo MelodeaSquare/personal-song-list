@@ -2,7 +2,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MELODEA SQUARE | My Personal Song List</title>
+  <title>Personal Song List — MELODEA SQUARE</title>
+  <meta name="description" content="音楽で、自分の気持ちに寄り添う。MELODEA SQUAREのパーソナルソングリスト。" />
+  <meta name="theme-color" content="#f3f0e9" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -118,25 +120,265 @@
       opacity: 1;
     }
   </style>
+
+  <style id="soho-brooklyn-redesign">
+    :root {
+      --charcoal: #252522;
+      --turquoise: #078d78;
+      --orange: #c96543;
+      --yellow: #e7b84e;
+      --white: #fffefa;
+      --offwhite: #f3f0e9;
+      --hairline: #d8d1c5;
+      --ink-soft: #666158;
+      --paper: #f8f6f0;
+      --serif: "Cormorant Garamond", "Noto Serif JP", Georgia, serif;
+      --sans: "Plus Jakarta Sans", "Noto Sans JP", sans-serif;
+    }
+
+    html, body {
+      background: var(--offwhite) !important;
+      color: var(--charcoal) !important;
+      font-family: var(--sans);
+    }
+    body { background-image: linear-gradient(90deg, rgba(37,37,34,.018) 1px, transparent 1px); background-size: 36px 36px; }
+    main.max-w-xl {
+      width: min(100% - 40px, 820px) !important;
+      max-width: 820px !important;
+      padding: 28px 0 88px !important;
+    }
+    main > header {
+      min-height: 58px;
+      border-bottom: 1px solid var(--charcoal) !important;
+      padding-bottom: 16px !important;
+    }
+    main > header > div:first-child { gap: 13px; }
+    main > header > div:first-child > span:last-child {
+      letter-spacing: .28em !important;
+      font-size: 11px !important;
+    }
+    main > header [role="group"] {
+      border-color: var(--hairline) !important;
+      background: var(--paper) !important;
+      padding: 3px !important;
+    }
+    #btnLangJa, #btnLangEn { min-width: 42px; padding: 7px 12px !important; }
+    main > section:first-of-type {
+      padding: 72px 7% 48px !important;
+      border-bottom: 1px solid var(--charcoal) !important;
+      position: relative;
+    }
+
+    }
+    main > section:first-of-type h1 {
+      font-family: var(--serif) !important;
+      font-size: clamp(54px, 8.5vw, 86px) !important;
+      line-height: .91 !important;
+      font-weight: 600 !important;
+      letter-spacing: -.045em !important;
+      max-width: 760px;
+      margin-inline: auto;
+    }
+    #uiDynamicSubtitle {
+      margin-top: 24px !important;
+      font-family: "Noto Serif JP", serif;
+      font-size: 15px !important;
+      font-weight: 600 !important;
+      letter-spacing: .12em !important;
+    }
+    #uiTagline {
+      font-size: 9px !important;
+      letter-spacing: .18em !important;
+    }
+    #uiIntroDesc {
+      max-width: 590px;
+      margin: 44px auto 0 !important;
+      color: #49463f !important;
+      font-size: 14px !important;
+      line-height: 2.15 !important;
+      text-align: center !important;
+    }
+    main > section:first-of-type > div:last-child {
+      max-width: 590px;
+      margin: 28px auto 0 !important;
+      padding-top: 18px !important;
+      border-top: 1px solid var(--hairline) !important;
+    }
+    main > section:not(:first-of-type) {
+      padding-top: 44px !important;
+      padding-bottom: 44px !important;
+      border-color: var(--hairline) !important;
+    }
+    main > section h2, #uiPreviewSectionTitle {
+      font-size: 10px !important;
+      letter-spacing: .2em !important;
+      font-weight: 800 !important;
+    }
+    #uiFilledCounter {
+      background: #e9dfc9 !important;
+      color: var(--charcoal) !important;
+      border-radius: 2px !important;
+      padding: 5px 10px !important;
+      letter-spacing: .04em !important;
+    }
+    #inputNickname, .lounge-input {
+      border-bottom: 1px solid #817b70 !important;
+      padding: 13px 3px !important;
+      font-size: 15px !important;
+    }
+    .lounge-input:focus, #inputNickname:focus { border-bottom: 2px solid var(--turquoise) !important; background: rgba(255,254,250,.7) !important; }
+    #questionsList > div {
+      padding: 27px 0 !important;
+      display: grid;
+      grid-template-columns: minmax(180px, .85fr) minmax(0, 1.15fr);
+      gap: 22px;
+      align-items: start;
+    }
+    #questionsList > div:first-child { padding-top: 8px !important; }
+    #questionsList > div:last-child { padding-bottom: 8px !important; }
+    #questionsList > div > div:first-child { align-items: flex-start !important; gap: 12px !important; }
+    #questionsList > div > div:first-child > span {
+      display: inline-flex !important;
+      align-items: flex-start !important;
+      justify-content: flex-start !important;
+      flex: 0 0 36px;
+      width: 36px;
+      min-width: 36px;
+      height: 31px;
+      padding: 0 10px 0 0 !important;
+      margin-top: -2px;
+      border: 0 !important;
+      border-right: 1px solid #c9bfb0 !important;
+      border-radius: 0 !important;
+      background: transparent !important;
+      color: #a65e48 !important;
+      font-family: "Cormorant Garamond", "Noto Serif JP", Georgia, serif !important;
+      font-size: 25px !important;
+      font-weight: 600 !important;
+      line-height: 1 !important;
+      letter-spacing: -.055em !important;
+      font-variant-numeric: oldstyle-nums;
+    }
+    #questionsList > div > div:first-child > p {
+      font-family: "Noto Serif JP", serif;
+      font-size: 13px !important;
+      line-height: 1.85 !important;
+    }
+    #questionsList > div > div:last-child { padding-left: 0 !important; }
+    .lounge-input::placeholder { color: #999287 !important; }
+    .lounge-textarea {
+      background: var(--paper) !important;
+      border: 1px solid #c9c1b4 !important;
+      border-radius: 0 !important;
+      padding: 17px 18px !important;
+      line-height: 1.9 !important;
+    }
+    .lounge-textarea:focus { border-color: var(--turquoise) !important; }
+    #reflectionCharCount { color: var(--ink-soft) !important; }
+    #previewSection { padding-top: 48px !important; }
+    #btnFormatPost, #btnFormatStory {
+      border-radius: 0 !important;
+      min-height: 68px;
+      letter-spacing: .025em;
+    }
+    #btnCreateImage {
+      border-radius: 0 !important;
+      min-height: 58px;
+      background: var(--charcoal) !important;
+      color: var(--white) !important;
+      border-color: var(--charcoal) !important;
+      letter-spacing: .16em !important;
+    }
+    #btnCreateImage:hover { background: #a65e48 !important; border-color: #a65e48 !important; }
+    #previewSection > div:has(> #previewFrame) {
+      background: #e9e4d9 !important;
+      border: 1px solid var(--hairline) !important;
+      border-radius: 0 !important;
+      padding: clamp(18px, 4vw, 34px) !important;
+    }
+    #previewFrame {
+      border: 1px solid #bcb4a7 !important;
+      box-shadow: 0 14px 38px rgba(37,37,34,.12);
+    }
+    #saveGuideCard { border-color: var(--hairline) !important; }
+
+    #saveGuideCard li > span:first-child {
+      width: 22px !important;
+      height: 24px !important;
+      min-width: 22px !important;
+      margin-top: 0 !important;
+      border-radius: 0 !important;
+      background: transparent !important;
+      color: #a65e48 !important;
+      font-family: "Cormorant Garamond", "Noto Serif JP", Georgia, serif !important;
+      font-size: 21px !important;
+      font-weight: 600 !important;
+      line-height: 1 !important;
+    }
+    #saveGuideCard button {
+      border-radius: 0 !important;
+      min-height: 48px;
+      letter-spacing: .035em;
+    }
+    #btnDownloadPng { background: var(--charcoal) !important; border-color: var(--charcoal) !important; }
+    #btnSharePng { background: #a65e48 !important; border-color: #a65e48 !important; }
+    #btnCopyCaption, #btnCopyHandle, #btnCopyTag {
+      border-radius: 0 !important;
+      min-height: 40px;
+    }
+    main > footer {
+      margin-top: 72px !important;
+      padding-top: 24px !important;
+      border-color: var(--charcoal) !important;
+    }
+    main > footer p:first-child { letter-spacing: .3em !important; }
+    #toastBanner { border-radius: 0 !important; box-shadow: 0 8px 30px rgba(0,0,0,.2) !important; }
+    button { transition: background-color .18s ease, color .18s ease, border-color .18s ease, transform .18s ease !important; }
+    button:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--turquoise) !important;
+      outline-offset: 3px !important;
+    }
+
+    @media (max-width: 640px) {
+      main.max-w-xl { width: min(100% - 32px, 540px) !important; padding-top: 18px !important; }
+      main > section:first-of-type { padding: 52px 2px 34px !important; }
+      main > section:first-of-type:before { font-size: 8px; letter-spacing: .16em; margin-bottom: 20px; }
+      main > section:first-of-type h1 { font-size: clamp(46px, 13vw, 66px) !important; }
+      #uiDynamicSubtitle { font-size: 13px !important; }
+      #uiIntroDesc { margin-top: 32px !important; text-align: left !important; font-size: 13px !important; }
+      main > section:not(:first-of-type) { padding-top: 32px !important; padding-bottom: 32px !important; }
+      #questionsList > div {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 21px 0 !important;
+      }
+      #questionsList > div > div:last-child { padding-left: 48px !important; }
+      #questionsList > div > div:first-child > p { font-size: 13px !important; }
+      #previewSection > div:has(> #previewFrame) { padding: 14px !important; }
+      #saveGuideCard > div:first-of-type { grid-template-columns: 1fr; }
+      main > footer { margin-top: 52px !important; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+
 </head>
 <body class="bg-[#F9F9F9] text-[#2B2B2B] min-h-screen">
-  <!-- 4-Color Brand Top Bar (#2B2B2B, #00AF91, #FB7E41, #FFC648) -->
-  <div class="w-full h-1.5 flex">
-    <div class="h-full w-1/4 bg-[#2B2B2B]"></div>
-    <div class="h-full w-1/4 bg-[#00AF91]"></div>
-    <div class="h-full w-1/4 bg-[#FB7E41]"></div>
-    <div class="h-full w-1/4 bg-[#FFC648]"></div>
+  <!-- Original four-color brand line, retained only at the very top -->
+  <div class="w-full h-[4px] flex" aria-hidden="true">
+    <span class="flex-1 bg-[#2B2B2B]"></span>
+    <span class="flex-1 bg-[#00AF91]"></span>
+    <span class="flex-1 bg-[#FB7E41]"></span>
+    <span class="flex-1 bg-[#FFC648]"></span>
   </div>
 
   <main class="max-w-xl mx-auto px-5 sm:px-7 pt-6 pb-20">
     <!-- Top Masthead & JA/EN Switcher -->
     <header class="flex items-center justify-between gap-3 pb-4 border-b border-[#2B2B2B]">
       <div class="flex items-center gap-2.5 min-w-0">
-        <span class="inline-flex items-center gap-1 shrink-0" aria-hidden="true">
-          <span class="w-2 h-2 rounded-full bg-[#2B2B2B]"></span>
-          <span class="w-2 h-2 rounded-full bg-[#00AF91]"></span>
-          <span class="w-2 h-2 rounded-full bg-[#FB7E41]"></span>
-          <span class="w-2 h-2 rounded-full bg-[#FFC648]"></span>
+        <span class="inline-flex items-center shrink-0" aria-hidden="true">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#a65e48]"></span>
         </span>
         <span class="font-extrabold tracking-[0.24em] text-[11px] sm:text-xs uppercase text-[#2B2B2B] truncate">
           MELODEA SQUARE
@@ -513,10 +755,10 @@
           privacyTitleHtml: 'ログイン・アプリ不要／<wbr>ブラウザ内のみで完結',
           privacyBodyHtml:
             '入力内容は外部サーバーへ<wbr>送信・保存されません。<br class="sm:hidden" />ページを閉じたり再読み込みしたりすると、<wbr>入力中のデータは消去されます。',
-          secProfileTitle: '01 / CURATOR',
+          secProfileTitle: 'THE CURATOR',
           labelNickname: 'お名前・ニックネーム',
           placeholderNickname: 'ニックネームを入力',
-          secQuestionsTitle: '02 / 8 TRACKS · MOOD & SCENE',
+          secQuestionsTitle: '8 TRACKS · MOOD & SCENE',
           autoSkipNote: '未入力の項目は画像に表示されません',
           labelSong: '聴きたい曲・アーティスト',
           placeholderSong: '曲名・アーティスト名を入力',
@@ -525,7 +767,7 @@
           secReflectionTitle: '♪ 私にとって音楽はどんな存在？',
           placeholderReflection: '自由に書いてみましょう',
           closingWordHtml: '正解はありません。<wbr>自分だけの音楽リストを作ってみましょう。',
-          previewSectionTitle: '03 / EDITION FORMAT & EXPORT',
+          previewSectionTitle: 'YOUR EDITION · FORMAT & EXPORT',
           formatPostLabel: 'Instagram 投稿（バランス最適化）',
           formatPostSub: '内容に合わせて自動調整',
           formatStoryLabel: 'Instagram ストーリーズ',
@@ -579,10 +821,10 @@
           privacyTitleHtml: 'No Login or App Needed · <wbr>Runs Only in Your Browser',
           privacyBodyHtml:
             'Nothing is sent to or stored on an external server. Closing or reloading the page clears your in-memory inputs.',
-          secProfileTitle: '01 / CURATOR',
+          secProfileTitle: 'THE CURATOR',
           labelNickname: 'Name / Nickname',
           placeholderNickname: 'Enter a nickname',
-          secQuestionsTitle: '02 / 8 TRACKS · MOOD & SCENE',
+          secQuestionsTitle: '8 TRACKS · MOOD & SCENE',
           autoSkipNote: 'Blank items are omitted from the image',
           labelSong: 'Song / Artist to Listen To',
           placeholderSong: 'Enter song or artist',
@@ -591,7 +833,7 @@
           secReflectionTitle: '♪ What music means to me',
           placeholderReflection: 'Write your thoughts freely',
           closingWordHtml: 'There are no right or wrong answers. <wbr>Create your own personal song list.',
-          previewSectionTitle: '03 / EDITION FORMAT & EXPORT',
+          previewSectionTitle: 'YOUR EDITION · FORMAT & EXPORT',
           formatPostLabel: 'Instagram Post (Auto-Fit)',
           formatPostSub: 'Compact ratio matched to entries',
           formatStoryLabel: 'Instagram Stories',
@@ -945,7 +1187,7 @@
       function drawEditorialCover(ctx, boxX, boxY, boxW, boxH, isStory) {
         ctx.save();
         roundRectPath(ctx, boxX, boxY, boxW, boxH, 10);
-        ctx.fillStyle = '#2B2B2B';
+        ctx.fillStyle = '#252522';
         ctx.fill();
 
         // Top 3-color accent bar inside cover
@@ -1124,12 +1366,12 @@
         uiFilledCounter.textContent = dict.filledCounter(totalFilled);
         uiDynamicSubtitle.textContent = dict.listSubtitle(state.nickname);
 
-        const C_CHARCOAL = '#2B2B2B';
-        const C_TURQUOISE = '#00AF91';
-        const C_ORANGE = '#FB7E41';
-        const C_YELLOW = '#FFC648';
+        const C_CHARCOAL = '#252522';
+        const C_TURQUOISE = '#078D78';
+        const C_ORANGE = '#C96543';
+        const C_YELLOW = '#E7B84E';
         const C_WHITE = '#FFFFFF';
-        const C_OFFWHITE = '#F9F9F9';
+        const C_OFFWHITE = '#F3F0E9';
 
         const W = 1080;
         const padX = 56;
